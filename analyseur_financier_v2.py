@@ -173,9 +173,9 @@ if ticker_symbole:
 
                 # Display sources logs in sidebar if fallback was triggered
                 if logs_sources:
-                    st.sidebar.info("💡 **Système de secours activé :**
-" + "
-".join([f"- {l}" for l in logs_sources]))
+                  
+        st.sidebar.info(f"💡 **Système de secours activé :**\n" + "\n".join([f"- {l}" for l in logs_sources]))
+
                 else:
                     st.sidebar.success("✅ Toutes les données proviennent de la base principale.")
 
